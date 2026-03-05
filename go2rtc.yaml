@@ -1,0 +1,12 @@
+# go2rtc configuration for KitchenIQ
+# Edit the RTSP URLs below to match your camera setup
+# go2rtc converts RTSP to browser-playable MSE/WebRTC streams
+
+api:
+  listen: ":1984"
+
+streams:
+  kitchen1: rtsp://username:password@CAMERA_IP:554/stream1
+  kitchen2: rtsp://username:password@CAMERA_IP:554/stream2
+  pickup: rtsp://username:password@CAMERA_IP:554/stream3
+  speaker: rtsp://username:password@CAMERA_IP:554/stream4

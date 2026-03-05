@@ -1,0 +1,31 @@
+# VSS Remote LLM Deployment - Environment Variables
+# Copy this to: video-search-and-summarization/deploy/docker/remote_llm_deployment/.env
+
+# === API KEYS (REQUIRED - replace with your actual keys) ===
+NGC_API_KEY=your_ngc_api_key_here
+NVIDIA_API_KEY=your_nvidia_api_key_here
+HF_TOKEN=your_huggingface_token_here
+
+# === Server Ports ===
+FRONTEND_PORT=9100
+BACKEND_PORT=8100
+
+# === Database Credentials ===
+GRAPH_DB_USERNAME=neo4j
+GRAPH_DB_PASSWORD=password
+
+# === CA-RAG Config ===
+CA_RAG_CONFIG=./config.yaml
+
+# === Feature Flags ===
+ENABLE_AUDIO=false
+DISABLE_CV_PIPELINE=true
+INSTALL_PROPRIETARY_CODECS=false
+DISABLE_GUARDRAILS=true
+
+# === VLM Configuration ===
+VLM_MODEL_TO_USE=cosmos-reason2
+MODEL_PATH=git:https://huggingface.co/nvidia/Cosmos-Reason2-8B
+
+# === GPU ===
+NVIDIA_VISIBLE_DEVICES=0
