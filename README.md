@@ -3,7 +3,7 @@
 > **NVIDIA Cosmos Cookoff 2026 Submission**
 > Multi-camera video analytics for quick-service restaurants using Cosmos Reason 2 on Jetson AGX Thor.
 
-https://github.com/user-attachments/assets/PLACEHOLDER_DEMO_VIDEO
+https://farukalamai.substack.com/p/kitcheniq-qsr-operations-intelligence
 
 ---
 
